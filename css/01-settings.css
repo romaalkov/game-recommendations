@@ -1,0 +1,26 @@
+/* ITCSS: Settings — переменные интерфейса. */
+:root {
+  color-scheme: light;
+  --bg: #f3f5f8; --surface: #fff; --text: #192335; --muted: #536176;
+  --line: #d6dde7; --primary: #2459aa; --primary-hover: #19478e;
+  --on-primary: #fff; --tag: #e9eff9; --tag-text: #274a85;
+  --focus: #2360bf; --success: #197047; --radius: 10px;
+}
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --bg: #151b25; --surface: #212a38; --text: #eaf0fa; --muted: #b7c3d5;
+  --line: #3b495c; --primary: #85b4ff; --primary-hover: #a8caff;
+  --on-primary: #132039; --tag: #304260; --tag-text: #d6e5ff;
+  --focus: #91b7ff; --success: #8bd9ab;
+}
+/* Лёгкая игровая палитра, отличающаяся от базового интерфейса. */
+:root {
+  --bg:#f1f3f8; --surface:#fff; --text:#20253a; --muted:#59637a;
+  --line:#dce1ec; --primary:#5155b5; --primary-hover:#40439b;
+  --tag:#ececfa; --tag-text:#42458c; --focus:#6969cb;
+}
+:root[data-theme="dark"] {
+  --bg:#111421; --surface:#1b2031; --text:#edf0fc; --muted:#b5bed5;
+  --line:#353e56; --primary:#9496ff; --primary-hover:#b3b5ff;
+  --tag:#2c3153; --tag-text:#dfe0ff; --focus:#a6a8ff;
+}

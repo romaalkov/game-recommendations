@@ -1,0 +1,702 @@
+[
+  {
+    "game": "Cyberpunk 2077",
+    "id": "1091500",
+    "image": "assets/covers/1091500.jpg",
+    "source": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1091500/header.jpg",
+    "size_bytes": 34342
+  },
+  {
+    "game": "Red Dead Redemption 2",
+    "id": "1174180",
+    "image": "assets/covers/1174180.jpg",
+    "source": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1174180/header.jpg",
+    "size_bytes": 51987
+  },
+  {
+    "game": "Elden Ring",
+    "id": "1245620",
+    "image": "assets/covers/1245620.jpg",
+    "source": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1245620/header.jpg",
+    "size_bytes": 32689
+  },
+  {
+    "game": "Baldur's Gate 3",
+    "id": "1086940",
+    "image": "assets/covers/1086940.jpg",
+    "source": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1086940/header.jpg",
+    "size_bytes": 56973
+  },
+  {
+    "game": "The Witcher 3: Wild Hunt",
+    "id": "292030",
+    "image": "assets/covers/292030.jpg",
+    "source": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/292030/header.jpg",
+    "size_bytes": 39618
+  },
+  {
+    "game": "Counter-Strike 2",
+    "id": "730",
+    "image": "assets/covers/730.jpg",
+    "source": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/730/header.jpg",
+    "size_bytes": 34296
+  },
+  {
+    "game": "Dota 2",
+    "id": "570",
+    "image": "assets/covers/570.jpg",
+    "source": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/570/header.jpg",
+    "size_bytes": 37878
+  },
+  {
+    "game": "PUBG: BATTLEGROUNDS",
+    "id": "578080",
+    "image": "assets/covers/578080.jpg",
+    "source": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/578080/header.jpg",
+    "size_bytes": 60839
+  },
+  {
+    "game": "Apex Legends",
+    "id": "1172470",
+    "image": "assets/covers/1172470.jpg",
+    "source": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1172470/header.jpg",
+    "size_bytes": 55418
+  },
+  {
+    "game": "Rust",
+    "id": "252490",
+    "image": "assets/covers/252490.jpg",
+    "source": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/252490/header.jpg",
+    "size_bytes": 16537
+  },
+  {
+    "game": "Stardew Valley",
+    "id": "413150",
+    "image": "assets/covers/413150.jpg",
+    "source": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/413150/header.jpg",
+    "size_bytes": 58853
+  },
+  {
+    "game": "Terraria",
+    "id": "105600",
+    "image": "assets/covers/105600.jpg",
+    "source": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/105600/header.jpg",
+    "size_bytes": 62177
+  },
+  {
+    "game": "Hades",
+    "id": "1145360",
+    "image": "assets/covers/1145360.jpg",
+    "source": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1145360/header.jpg",
+    "size_bytes": 56368
+  },
+  {
+    "game": "Hollow Knight",
+    "id": "367520",
+    "image": "assets/covers/367520.jpg",
+    "source": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/367520/header.jpg",
+    "size_bytes": 43840
+  },
+  {
+    "game": "Portal 2",
+    "id": "620",
+    "image": "assets/covers/620.jpg",
+    "source": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/620/header.jpg",
+    "size_bytes": 44683
+  },
+  {
+    "game": "Left 4 Dead 2",
+    "id": "550",
+    "image": "assets/covers/550.jpg",
+    "source": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/550/header.jpg",
+    "size_bytes": 39230
+  },
+  {
+    "game": "Half-Life 2",
+    "id": "220",
+    "image": "assets/covers/220.jpg",
+    "source": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/220/header.jpg",
+    "size_bytes": 26962
+  },
+  {
+    "game": "Celeste",
+    "id": "504230",
+    "image": "assets/covers/504230.jpg",
+    "source": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/504230/header.jpg",
+    "size_bytes": 44591
+  },
+  {
+    "game": "Slay the Spire",
+    "id": "646570",
+    "image": "assets/covers/646570.jpg",
+    "source": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/646570/header.jpg",
+    "size_bytes": 44133
+  },
+  {
+    "game": "FTL: Faster Than Light",
+    "id": "212680",
+    "image": "assets/covers/212680.jpg",
+    "source": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/212680/header.jpg",
+    "size_bytes": 18137
+  },
+  {
+    "game": "Into the Breach",
+    "id": "590380",
+    "image": "assets/covers/590380.jpg",
+    "source": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/590380/header.jpg",
+    "size_bytes": 40933
+  },
+  {
+    "game": "Civilization VI",
+    "id": "289070",
+    "image": "assets/covers/289070.jpg",
+    "source": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/289070/header.jpg",
+    "size_bytes": 23042
+  },
+  {
+    "game": "XCOM 2",
+    "id": "268500",
+    "image": "assets/covers/268500.jpg",
+    "source": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/268500/header.jpg",
+    "size_bytes": 109000
+  },
+  {
+    "game": "Euro Truck Simulator 2",
+    "id": "227300",
+    "image": "assets/covers/227300.jpg",
+    "source": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/227300/header.jpg",
+    "size_bytes": 41153
+  },
+  {
+    "game": "Factorio",
+    "id": "427520",
+    "image": "assets/covers/427520.jpg",
+    "source": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/427520/header.jpg",
+    "size_bytes": 69468
+  },
+  {
+    "game": "Destiny 2",
+    "id": "1085660",
+    "image": "assets/covers/1085660.jpg",
+    "source": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1085660/header.jpg",
+    "size_bytes": 20938
+  },
+  {
+    "game": "Warframe",
+    "id": "230410",
+    "image": "assets/covers/230410.jpg",
+    "source": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/230410/header.jpg",
+    "size_bytes": 49321
+  },
+  {
+    "game": "Rainbow Six Siege",
+    "id": "359550",
+    "image": "assets/covers/359550.jpg",
+    "source": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/359550/header.jpg",
+    "size_bytes": 50535
+  },
+  {
+    "game": "Grand Theft Auto V Enhanced",
+    "id": "3240220",
+    "image": "assets/covers/3240220.jpg",
+    "source": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3240220/header.jpg",
+    "size_bytes": 57218
+  },
+  {
+    "game": "Call of Duty",
+    "id": "1938090",
+    "image": "assets/covers/1938090.jpg",
+    "source": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1938090/header.jpg",
+    "size_bytes": 33259
+  },
+  {
+    "game": "God of War",
+    "id": "1593500",
+    "image": "assets/covers/1593500.jpg",
+    "source": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1593500/header.jpg",
+    "size_bytes": 37714
+  },
+  {
+    "game": "God of War Ragnarök",
+    "id": "2322010",
+    "image": "assets/covers/2322010.jpg",
+    "source": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2322010/header.jpg",
+    "size_bytes": 47645
+  },
+  {
+    "game": "Marvel's Spider-Man Remastered",
+    "id": "1817070",
+    "image": "assets/covers/1817070.jpg",
+    "source": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1817070/header.jpg",
+    "size_bytes": 35271
+  },
+  {
+    "game": "Marvel's Spider-Man: Miles Morales",
+    "id": "1817190",
+    "image": "assets/covers/1817190.jpg",
+    "source": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1817190/header.jpg",
+    "size_bytes": 28196
+  },
+  {
+    "game": "Horizon Zero Dawn",
+    "id": "1151640",
+    "image": "assets/covers/1151640.jpg",
+    "source": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1151640/header.jpg",
+    "size_bytes": 54076
+  },
+  {
+    "game": "Horizon Forbidden West",
+    "id": "2420110",
+    "image": "assets/covers/2420110.jpg",
+    "source": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2420110/header.jpg",
+    "size_bytes": 58665
+  },
+  {
+    "game": "UNCHARTED: Legacy of Thieves Collection",
+    "id": "1659420",
+    "image": "assets/covers/1659420.jpg",
+    "source": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1659420/header.jpg",
+    "size_bytes": 30706
+  },
+  {
+    "game": "The Last of Us Part I",
+    "id": "1888930",
+    "image": "assets/covers/1888930.jpg",
+    "source": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1888930/header.jpg",
+    "size_bytes": 33873
+  },
+  {
+    "game": "Ghost of Tsushima Director's Cut",
+    "id": "2215430",
+    "image": "assets/covers/2215430.jpg",
+    "source": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2215430/header.jpg",
+    "size_bytes": 36239
+  },
+  {
+    "game": "Lies of P",
+    "id": "1627720",
+    "image": "assets/covers/1627720.jpg",
+    "source": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1627720/header.jpg",
+    "size_bytes": 30245
+  },
+  {
+    "game": "Sons of the Forest",
+    "id": "1326470",
+    "image": "assets/covers/1326470.jpg",
+    "source": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1326470/header.jpg",
+    "size_bytes": 27444
+  },
+  {
+    "game": "The Forest",
+    "id": "242760",
+    "image": "assets/covers/242760.jpg",
+    "source": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/242760/header.jpg",
+    "size_bytes": 36847
+  },
+  {
+    "game": "Valheim",
+    "id": "892970",
+    "image": "assets/covers/892970.jpg",
+    "source": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/892970/header.jpg",
+    "size_bytes": 52072
+  },
+  {
+    "game": "Palworld",
+    "id": "1623730",
+    "image": "assets/covers/1623730.jpg",
+    "source": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1623730/header.jpg",
+    "size_bytes": 60815
+  },
+  {
+    "game": "Dead by Daylight",
+    "id": "381210",
+    "image": "assets/covers/381210.jpg",
+    "source": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/381210/header.jpg",
+    "size_bytes": 43506
+  },
+  {
+    "game": "Phasmophobia",
+    "id": "739630",
+    "image": "assets/covers/739630.jpg",
+    "source": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/739630/header.jpg",
+    "size_bytes": 22429
+  },
+  {
+    "game": "Lethal Company",
+    "id": "1966720",
+    "image": "assets/covers/1966720.jpg",
+    "source": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1966720/header.jpg",
+    "size_bytes": 62939
+  },
+  {
+    "game": "Subnautica",
+    "id": "264710",
+    "image": "assets/covers/264710.jpg",
+    "source": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/264710/header.jpg",
+    "size_bytes": 128450
+  },
+  {
+    "game": "Subnautica: Below Zero",
+    "id": "848450",
+    "image": "assets/covers/848450.jpg",
+    "source": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/848450/header.jpg",
+    "size_bytes": 65827
+  },
+  {
+    "game": "Risk of Rain 2",
+    "id": "632360",
+    "image": "assets/covers/632360.jpg",
+    "source": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/632360/header.jpg",
+    "size_bytes": 33887
+  },
+  {
+    "game": "Deep Rock Galactic",
+    "id": "548430",
+    "image": "assets/covers/548430.jpg",
+    "source": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/548430/header.jpg",
+    "size_bytes": 66659
+  },
+  {
+    "game": "HELLDIVERS 2",
+    "id": "553850",
+    "image": "assets/covers/553850.jpg",
+    "source": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/553850/header.jpg",
+    "size_bytes": 47146
+  },
+  {
+    "game": "Lost Ark",
+    "id": "1599340",
+    "image": "assets/covers/1599340.jpg",
+    "source": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1599340/header.jpg",
+    "size_bytes": 62468
+  },
+  {
+    "game": "Dead Cells",
+    "id": "588650",
+    "image": "assets/covers/588650.jpg",
+    "source": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/588650/header.jpg",
+    "size_bytes": 113671
+  },
+  {
+    "game": "Vampire Survivors",
+    "id": "1794680",
+    "image": "assets/covers/1794680.jpg",
+    "source": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1794680/header.jpg",
+    "size_bytes": 51232
+  },
+  {
+    "game": "The Binding of Isaac: Rebirth",
+    "id": "250900",
+    "image": "assets/covers/250900.jpg",
+    "source": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/250900/header.jpg",
+    "size_bytes": 29810
+  },
+  {
+    "game": "Cuphead",
+    "id": "268910",
+    "image": "assets/covers/268910.jpg",
+    "source": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/268910/header.jpg",
+    "size_bytes": 46289
+  },
+  {
+    "game": "It Takes Two",
+    "id": "1426210",
+    "image": "assets/covers/1426210.jpg",
+    "source": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1426210/header.jpg",
+    "size_bytes": 51761
+  },
+  {
+    "game": "A Way Out",
+    "id": "1222700",
+    "image": "assets/covers/1222700.jpg",
+    "source": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1222700/header.jpg",
+    "size_bytes": 42873
+  },
+  {
+    "game": "Overcooked! 2",
+    "id": "728880",
+    "image": "assets/covers/728880.jpg",
+    "source": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/728880/header.jpg",
+    "size_bytes": 68548
+  },
+  {
+    "game": "Human: Fall Flat",
+    "id": "477160",
+    "image": "assets/covers/477160.jpg",
+    "source": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/477160/header.jpg",
+    "size_bytes": 66832
+  },
+  {
+    "game": "Among Us",
+    "id": "945360",
+    "image": "assets/covers/945360.jpg",
+    "source": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/945360/header.jpg",
+    "size_bytes": 38862
+  },
+  {
+    "game": "Wartales",
+    "id": "1527950",
+    "image": "assets/covers/1527950.jpg",
+    "source": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1527950/header.jpg",
+    "size_bytes": 30909
+  },
+  {
+    "game": "RimWorld",
+    "id": "294100",
+    "image": "assets/covers/294100.jpg",
+    "source": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/294100/header.jpg",
+    "size_bytes": 44948
+  },
+  {
+    "game": "Timberborn",
+    "id": "1062090",
+    "image": "assets/covers/1062090.jpg",
+    "source": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1062090/header.jpg",
+    "size_bytes": 56356
+  },
+  {
+    "game": "Cities: Skylines",
+    "id": "255710",
+    "image": "assets/covers/255710.jpg",
+    "source": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/255710/header.jpg",
+    "size_bytes": 43699
+  },
+  {
+    "game": "Cities: Skylines II",
+    "id": "949230",
+    "image": "assets/covers/949230.jpg",
+    "source": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/949230/header.jpg",
+    "size_bytes": 35140
+  },
+  {
+    "game": "Satisfactory",
+    "id": "526870",
+    "image": "assets/covers/526870.jpg",
+    "source": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/526870/header.jpg",
+    "size_bytes": 41695
+  },
+  {
+    "game": "Core Keeper",
+    "id": "1621690",
+    "image": "assets/covers/1621690.jpg",
+    "source": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1621690/header.jpg",
+    "size_bytes": 49815
+  },
+  {
+    "game": "Divinity: Original Sin 2",
+    "id": "435150",
+    "image": "assets/covers/435150.jpg",
+    "source": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/435150/header.jpg",
+    "size_bytes": 52895
+  },
+  {
+    "game": "Fallout 4",
+    "id": "377160",
+    "image": "assets/covers/377160.jpg",
+    "source": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/377160/header.jpg",
+    "size_bytes": 37114
+  },
+  {
+    "game": "The Elder Scrolls V: Skyrim Special Edition",
+    "id": "489830",
+    "image": "assets/covers/489830.jpg",
+    "source": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/489830/header.jpg",
+    "size_bytes": 32023
+  },
+  {
+    "game": "Starfield",
+    "id": "1716740",
+    "image": "assets/covers/1716740.jpg",
+    "source": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1716740/header.jpg",
+    "size_bytes": 41127
+  },
+  {
+    "game": "Hogwarts Legacy",
+    "id": "990080",
+    "image": "assets/covers/990080.jpg",
+    "source": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/990080/header.jpg",
+    "size_bytes": 40282
+  },
+  {
+    "game": "Sekiro: Shadows Die Twice",
+    "id": "814380",
+    "image": "assets/covers/814380.jpg",
+    "source": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/814380/header.jpg",
+    "size_bytes": 39009
+  },
+  {
+    "game": "Dark Souls III",
+    "id": "374320",
+    "image": "assets/covers/374320.jpg",
+    "source": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/374320/header.jpg",
+    "size_bytes": 43735
+  },
+  {
+    "game": "Resident Evil 4",
+    "id": "2050650",
+    "image": "assets/covers/2050650.jpg",
+    "source": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2050650/header.jpg",
+    "size_bytes": 28807
+  },
+  {
+    "game": "Resident Evil 2",
+    "id": "883710",
+    "image": "assets/covers/883710.jpg",
+    "source": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/883710/header.jpg",
+    "size_bytes": 38328
+  },
+  {
+    "game": "Resident Evil Village",
+    "id": "1196590",
+    "image": "assets/covers/1196590.jpg",
+    "source": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1196590/header.jpg",
+    "size_bytes": 27146
+  },
+  {
+    "game": "DOOM Eternal",
+    "id": "782330",
+    "image": "assets/covers/782330.jpg",
+    "source": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/782330/header.jpg",
+    "size_bytes": 69469
+  },
+  {
+    "game": "DOOM",
+    "id": "379720",
+    "image": "assets/covers/379720.jpg",
+    "source": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/379720/header.jpg",
+    "size_bytes": 46694
+  },
+  {
+    "game": "Grand Theft Auto IV: The Complete Edition",
+    "id": "12210",
+    "image": "assets/covers/12210.jpg",
+    "source": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/12210/header.jpg",
+    "size_bytes": 33333
+  },
+  {
+    "game": "Metro Exodus",
+    "id": "412020",
+    "image": "assets/covers/412020.jpg",
+    "source": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/412020/header.jpg",
+    "size_bytes": 50308
+  },
+  {
+    "game": "Borderlands 3",
+    "id": "397540",
+    "image": "assets/covers/397540.jpg",
+    "source": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/397540/header.jpg",
+    "size_bytes": 60915
+  },
+  {
+    "game": "Borderlands 2",
+    "id": "49520",
+    "image": "assets/covers/49520.jpg",
+    "source": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/49520/header.jpg",
+    "size_bytes": 52895
+  },
+  {
+    "game": "The Outer Worlds",
+    "id": "578650",
+    "image": "assets/covers/578650.jpg",
+    "source": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/578650/header.jpg",
+    "size_bytes": 62605
+  },
+  {
+    "game": "HITMAN World of Assassination",
+    "id": "1659040",
+    "image": "assets/covers/1659040.jpg",
+    "source": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1659040/header.jpg",
+    "size_bytes": 25026
+  },
+  {
+    "game": "A Plague Tale: Requiem",
+    "id": "1182900",
+    "image": "assets/covers/1182900.jpg",
+    "source": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1182900/header.jpg",
+    "size_bytes": 25780
+  },
+  {
+    "game": "Solasta: Crown of the Magister",
+    "id": "1096530",
+    "image": "assets/covers/1096530.jpg",
+    "source": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1096530/header.jpg",
+    "size_bytes": 42159
+  },
+  {
+    "game": "Devil May Cry 5",
+    "id": "601150",
+    "image": "assets/covers/601150.jpg",
+    "source": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/601150/header.jpg",
+    "size_bytes": 57976
+  },
+  {
+    "game": "Battlefield 1",
+    "id": "1238840",
+    "image": "assets/covers/1238840.jpg",
+    "source": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1238840/header.jpg",
+    "size_bytes": 40472
+  },
+  {
+    "game": "Battlefield 2042",
+    "id": "1517290",
+    "image": "assets/covers/1517290.jpg",
+    "source": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1517290/header.jpg",
+    "size_bytes": 59691
+  },
+  {
+    "game": "Mass Effect Legendary Edition",
+    "id": "1328670",
+    "image": "assets/covers/1328670.jpg",
+    "source": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1328670/header.jpg",
+    "size_bytes": 50256
+  },
+  {
+    "game": "Forza Horizon 5",
+    "id": "1551360",
+    "image": "assets/covers/1551360.jpg",
+    "source": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1551360/header.jpg",
+    "size_bytes": 56059
+  },
+  {
+    "game": "Assetto Corsa",
+    "id": "244210",
+    "image": "assets/covers/244210.jpg",
+    "source": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/244210/header.jpg",
+    "size_bytes": 36472
+  },
+  {
+    "game": "Forza Motorsport",
+    "id": "2440510",
+    "image": "assets/covers/2440510.jpg",
+    "source": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2440510/header.jpg",
+    "size_bytes": 34644
+  },
+  {
+    "game": "Diablo IV",
+    "id": "2344520",
+    "image": "assets/covers/2344520.jpg",
+    "source": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2344520/header.jpg",
+    "size_bytes": 32546
+  },
+  {
+    "game": "Mortal Kombat 1",
+    "id": "1971870",
+    "image": "assets/covers/1971870.jpg",
+    "source": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1971870/header.jpg",
+    "size_bytes": 38407
+  },
+  {
+    "game": "TEKKEN 8",
+    "id": "1778820",
+    "image": "assets/covers/1778820.jpg",
+    "source": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1778820/header.jpg",
+    "size_bytes": 32149
+  },
+  {
+    "game": "Street Fighter 6",
+    "id": "1364780",
+    "image": "assets/covers/1364780.jpg",
+    "source": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1364780/header.jpg",
+    "size_bytes": 68241
+  }
+]

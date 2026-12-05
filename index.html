@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="GameMatch — сервис рекомендаций компьютерных игр.">
+  <title>Главная — GameMatch</title>
+  <link rel="stylesheet" href="css/main.css">
+  <script type="module" src="js/main.js"></script>
+</head>
+<body class="layout" data-page="index">
+  <header class="header">
+    <div class="container header__inner">
+      <a class="header__brand" href="index.html"><svg class="header__logo" width="31" height="26" viewBox="0 0 32 26" aria-hidden="true"><path d="M8 4h16c3 0 5 3 6 7l1 6c1 5-3 7-6 4l-4-4H11l-4 4c-3 3-7 1-6-4l1-6c1-4 3-7 6-7Z" fill="none" stroke="currentColor" stroke-width="2"/><path d="M7 10h8m-4-4v8" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><circle cx="23" cy="9" r="1.5" fill="currentColor"/><circle cx="26" cy="13" r="1.5" fill="currentColor"/></svg><span>Game<span class="header__brand-accent">Match</span></span></a>
+      <div class="header__controls">
+        <button id="theme-toggle" class="button button--outline header__theme" type="button" aria-pressed="false">Тёмная тема</button>
+        <details class="header__menu" id="menu-details">
+          <summary id="menu-toggle" class="button button--outline header__menu-button" aria-controls="main-nav"><span class="header__menu-icon" aria-hidden="true"></span><span>Меню</span></summary>
+          <nav id="main-nav" class="header__nav" aria-label="Основная навигация">
+      <a class="header__link" href="index.html" aria-current="page">Главная</a>
+      <a class="header__link" href="catalog.html">Каталог</a>
+      <a class="header__link" href="preferences.html">Подбор</a>
+      <a class="header__link" href="recommendations.html">Результаты</a>
+      <a class="header__link" href="favorites.html">Избранное</a>
+      </nav>
+        </details>
+      </div>
+    </div>
+  </header>
+  <main class="container page" id="main">
+<section class="hero">
+  <div class="hero__content">
+    <p class="hero__kicker">100 игр · ПК · Xbox · PlayStation</p>
+    <h1>Найди свою следующую игру</h1>
+    <p class="hero__intro">Выбери любимые жанры, платформу и режим игры. Мы подберём варианты под твой вкус.</p>
+    <div class="actions"><a class="button" href="preferences.html">Подобрать игру</a><a class="button button--outline" href="catalog.html">Открыть каталог</a></div>
+  </div>
+  <div class="hero__art" aria-hidden="true">
+    <img src="assets/covers/1091500.jpg" alt="" width="460" height="215" class="hero__cover hero__cover--one">
+    <img src="assets/covers/1245620.jpg" alt="" width="460" height="215" class="hero__cover hero__cover--two">
+    <img src="assets/covers/1174180.jpg" alt="" width="460" height="215" class="hero__cover hero__cover--three">
+  </div>
+</section>
+<section class="section" aria-labelledby="popular-title">
+  <div class="section__heading"><h2 id="popular-title">Популярные игры</h2><a href="catalog.html">Весь каталог →</a></div>
+  <div id="featured-grid" class="grid"></div>
+</section>
+    <noscript><p class="panel">Для работы интерактивных функций включи JavaScript.</p></noscript>
+  </main>
+  <footer class="footer"><div class="container"><p>GameMatch · Обложки и сведения об играх: <a href="https://store.steampowered.com/">Steam</a>.</p></div></footer>
+</body>
+</html>

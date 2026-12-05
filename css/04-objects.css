@@ -1,0 +1,13 @@
+/* ITCSS: Objects — общие схемы компоновки. */
+.container { width: min(1120px, calc(100% - 40px)); margin-inline: auto; }
+.page { flex: 1; padding-block: 38px; }
+.layout { display: flex; min-height: 100vh; flex-direction: column; }
+.grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
+.grid--two { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.actions { display: flex; gap: 10px; flex-wrap: wrap; align-items: center; }
+@media (max-width: 900px) { .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 600px) {
+  .container { width: calc(100% - 28px); }
+  .page { padding-block: 24px; }
+  .grid, .grid--two { grid-template-columns: 1fr; }
+}
